@@ -1,0 +1,5 @@
+../Drivers/CMSIS/Include/core_cm4.h:1688:22:__NVIC_EnableIRQ	16	static
+../Core/Src/uart_driver.c:8:6:uart_driver_init	16	static
+../Core/Src/uart_driver.c:22:6:uart_driver_write_char	16	static
+../Core/Src/uart_driver.c:32:6:uart_driver_write_string	16	static
+../Core/Src/uart_driver.c:40:6:uart_driver_irq_handler	24	static

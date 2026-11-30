@@ -1,0 +1,6 @@
+../Core/Src/eeprom.c:8:6:eeprom_init	16	static
+../Core/Src/eeprom.c:13:13:eeprom_delay_ms	16	static
+../Core/Src/eeprom.c:22:6:eeprom_write	40	static
+../Core/Src/eeprom.c:57:6:eeprom_read	40	static
+../Core/Src/eeprom.c:84:6:eeprom_load_password	48	static
+../Core/Src/eeprom.c:120:6:eeprom_save_password	24	static
